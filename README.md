@@ -1,11 +1,3 @@
----
-title: UK Crime Analysis MCP Server
-emoji: 🚔
-colorFrom: blue
-colorTo: red
-sdk: docker
-pinned: false
----
 # UK Crime Analysis MCP Server
 
 Welcome to the **UK Crime Analysis MCP (Model Context Protocol) Server**! This server provides AI assistants (like Claude) with a suite of tools to securely access and analyze data from the official UK Police API (`data.police.uk`).
